@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_blue">#0D6EFD</color>
+    <color name="primary_dark">#0A58CA</color>
+
+    <color name="accent_green">#198754</color> <color name="accent_orange">#FD7E14</color> <color name="white">#FFFFFF</color>
+    <color name="background_light">#F8F9FA</color>
+    <color name="text_main">#212529</color>
+    <color name="text_muted">#6C757D</color>
+    <color name="border_gray">#DEE2E6</color>
+</resources>
